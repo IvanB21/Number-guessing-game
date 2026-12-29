@@ -9,5 +9,5 @@ A command-line game in Python. The computer picks a number from 1 to 100 and you
 
 ## How to run
 ```
-python guess.py
+python GuessGame.py
 ```
